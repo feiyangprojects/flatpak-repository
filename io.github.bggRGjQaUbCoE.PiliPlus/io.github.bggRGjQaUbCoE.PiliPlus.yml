@@ -11,7 +11,9 @@ finish-args:
   - --socket=wayland
   - --socket=pulseaudio
   - --device=dri
+  - --system-own-name=com.example.piliplus
   - --own-name=com.example.piliplus
+  - --own-name=org.mpris.MediaPlayer2.com.example.piliplus.*
   - --talk-name=org.freedesktop.ScreenSaver
   - --talk-name=org.kde.StatusNotifierWatcher
 cleanup:
