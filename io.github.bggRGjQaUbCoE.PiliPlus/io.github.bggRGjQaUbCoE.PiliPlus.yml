@@ -36,8 +36,8 @@ modules:
       - /lib/pkgconfig
     sources:
       - type: archive
-        url: https://github.com/google/shaderc/archive/refs/tags/v2026.4.tar.gz
-        sha256: f06ce5bcca94e5df7f34e115743597d0ad2e13c5fe9213c67dc8c76031241947
+        url: https://github.com/google/shaderc/archive/refs/tags/v2026.5.tar.gz
+        sha256: 3fc77a44b18ab866009575675fb0cfd0c2953677d78d78e99b787f898c8b0d4b
         x-checker-data:
           type: anitya
           project-id: 19047
@@ -45,8 +45,8 @@ modules:
             https://github.com/google/shaderc/archive/refs/tags/v$version.tar.gz
       - type: archive
         url: 
-          https://github.com/KhronosGroup/glslang/archive/refs/tags/16.6.0.tar.gz
-        sha256: 9c09b901149c729df745057dafa815278aaa101b84d2b6e14f16a42de52f97f2
+          https://github.com/KhronosGroup/glslang/archive/refs/tags/16.7.0.tar.gz
+        sha256: 68b6beb0d4575fdac61b0530a46a427993543124f751fd08954048b4bf6ec04e
         dest: third_party/glslang
         x-checker-data:
           type: anitya
@@ -196,8 +196,8 @@ modules:
         only-arches:
           - x86_64
         url: 
-          https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0.2/PiliPlus_linux_2.2.0%2B5598_amd64.tar.gz
-        sha256: 7f58bf70ea10f3f94a1ce072363b83196f4baa1b4b71c338e21a99fcca71b120
+          https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_linux_2.2.1%2B5655_amd64.tar.gz
+        sha256: b85113370f88c2fc8cc70789a74915825ff9104d242b856571da13726b316667
         x-checker-data:
           type: json
           url: 
