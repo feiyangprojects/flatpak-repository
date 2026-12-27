@@ -55,8 +55,8 @@ modules:
             https://github.com/KhronosGroup/glslang/archive/refs/tags/$version.tar.gz
       - type: archive
         url: 
-          https://github.com/KhronosGroup/SPIRV-Headers/archive/refs/tags/vulkan-sdk-1.4.363.0.tar.gz
-        sha256: 5b3a0d099f5c7649e29c0938476c462e71d66ad89a0bde42fa1ba3eb476956c9
+          https://github.com/KhronosGroup/SPIRV-Headers/archive/refs/tags/vulkan-sdk-1.4.370.0.tar.gz
+        sha256: 81774784df75dbb93a5eb0561e66e90f656bf412f5ddd232cce7360e13fe0263
         dest: third_party/spirv-headers
         x-checker-data:
           type: anitya
@@ -65,8 +65,8 @@ modules:
             https://github.com/KhronosGroup/SPIRV-Headers/archive/refs/tags/vulkan-sdk-$version.tar.gz
       - type: archive
         url: 
-          https://github.com/KhronosGroup/SPIRV-Tools/archive/refs/tags/v2026.4.tar.gz
-        sha256: 92df4c377603f086c3d2a1eb2bd9b8f883a73ca890fb939d78a0cecdcc01686c
+          https://github.com/KhronosGroup/SPIRV-Tools/archive/refs/tags/v2026.5.tar.gz
+        sha256: ae39751afefb074ada047871beae5dce488d5f0c1c8144e778e0518db5fc8fca
         dest: third_party/spirv-tools
         x-checker-data:
           type: anitya
@@ -79,8 +79,8 @@ modules:
       - /share/pkgconfig
     sources:
       - type: archive
-        url: https://github.com/vcrhonek/hwdata/archive/refs/tags/v0.413.tar.gz
-        sha256: 5a71ab7a48c668ef912fcfdbec046949087019f8dd7fb967445d36fbeb778350
+        url: https://github.com/vcrhonek/hwdata/archive/refs/tags/v0.414.tar.gz
+        sha256: 553944a95d4ffedab13745a16a9fa552394f05b273b4a8318b11b0d456b23159
         x-checker-data:
           type: anitya
           project-id: 5387
@@ -196,8 +196,8 @@ modules:
         only-arches:
           - x86_64
         url: 
-          https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_linux_2.2.1%2B5655_amd64.tar.gz
-        sha256: b85113370f88c2fc8cc70789a74915825ff9104d242b856571da13726b316667
+          https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_linux_2.2.2%2B5717_amd64.tar.gz
+        sha256: 5dad465c9b865c150cafd9975927225e014560a06f836fe2b50566ad8998b2a9
         x-checker-data:
           type: json
           url: 
