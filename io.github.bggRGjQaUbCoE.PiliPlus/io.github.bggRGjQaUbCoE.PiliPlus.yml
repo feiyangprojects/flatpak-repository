@@ -196,8 +196,8 @@ modules:
         only-arches:
           - x86_64
         url: 
-          https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_linux_2.2.2%2B5726_amd64.tar.gz
-        sha256: f90e3d3c44fe9bc7a68cb8c1ac738d82adc2b23487bf75d930ee6fdcd4aa11e8
+          https://repo.feiya.ng/tmp/PiliPlus_linux_2.2.2%2B5761_amd64.tar.gz
+        sha256: dd6ba02cf00835a9cf6c283b2a536cd64af730438fe078c91c392d18dd5d0791
         x-checker-data:
           type: json
           url: 
